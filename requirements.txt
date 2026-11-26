@@ -1,0 +1,4 @@
+httpx[http2]>=0.28.1
+h2>=4.1.0
+socksio>=1.0.0
+dnspython>=2.7.0
